@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre o Curta</title>
+    <link rel="stylesheet" href="CSS_SITE_.css">
+    <style> 
+        .galeria-duas {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 40px;
+        }
+
+ .item {
+    text-align: center;
+  }
+
+  .item img {
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+
+    .item:hover img {
+        transform: scale(1.05); 
+        filter: brightness(85%); 
+    }
+
+  @media (max-width: 768px) {
+    .galeria {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .galeria-duas {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="menu">
+                <li><a href="HOMEPAGE.html">Início</a></li>
+                <li><a href="SOBRE_O_CURTA.html">Sobre o Curta</a></li>
+                <li><a href="MAKING_OF.html" class="ativo">Por Trás das Câmeras</a></li>
+                <li><a href="INTERAÇÃO.html">Fale com a Júlia</a></li>
+                <li><a href="EQUIPE.html">Equipe</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Veja Como Acontece Por Trás das Câmeras</h1>
+        <br>
+        <div class="galeria-duas">
+            <div class="item">
+                <img src="mk_of_1.jpeg" alt="Imagem 4">
+            </div>
+            <div class="item">
+                <img src="mk_of_2.jpeg" alt="Imagem 5">
+            </div>
+            </div>
+        <br>
+        <br>
+        <br>
+        <div class="galeria-duas">
+            <div class="item">
+                <img src="mk_of_3.jpeg" alt="Imagem 4">
+            </div>
+            <div class="item">
+                <img src="mk_of_4.jpeg" alt="Imagem 5">
+            </div>
+            </div>
+        <br>
+        <br>
+        <br>
+        <div class="galeria-duas">
+            <div class="item">
+                <img src="mk_of_5.jpeg" alt="Imagem 4">
+            </div>
+            <div class="item">
+                <img src="mk_of_6.jpeg" alt="Imagem 5">
+            </div>
+            </div>
+        <br>
+        <br>
+        <br>
+        <div class="galeria-duas">
+            <div class="item">
+                <img src="mk_of_7.jpeg" alt="Imagem 4">
+            </div>
+            <div class="item">
+                <img src="mk_of_8.jpeg" alt="Imagem 5">
+            </div>
+        </div>
+        <br>
+        <img src="LOGO_BRANCO.PNG" style="width: 15%; height: auto;"> 
+        <br>             
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Projeto de Faculdade</p>
+    </footer>
+</body>
+</html>

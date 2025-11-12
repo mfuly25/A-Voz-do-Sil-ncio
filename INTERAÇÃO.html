@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interação</title>
+    <link rel="stylesheet" href="CSS_SITE_.css">
+    <style> 
+      footer {
+    background-color: #9f2433;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="menu">
+                <li><a href="HOMEPAGE.html">Início</a></li>
+                <li><a href="SOBRE_O_CURTA.html">Sobre o Curta</a></li>
+                <li><a href="MAKING_OF.html">Por Trás das Câmeras</a></li>
+                <li><a href="INTERAÇÃO.html"  class="ativo">Fale com a Júlia </a></li>
+                <li><a href="EQUIPE.html">Equipe</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Escreva uma mensagem para ela</h1>
+  <p>O que você gostaria de dizer à protagonista?</p>
+  
+<textarea id="mensagem" placeholder="Escreva aqui sua mensagem..."></textarea><br>
+  <button onclick="enviarMensagem()">Enviar</button>
+
+  <div class="mensagem-final" id="mensagemFinal"></div>
+
+  <script>
+    const campo = document.getElementById('mensagem');
+    const final = document.getElementById('mensagemFinal');
+
+    
+    campo.addEventListener('keydown', function(event) {
+      if (event.key === "Enter" && !event.shiftKey) {
+        event.preventDefault(); 
+        enviarMensagem();
+      }
+    });
+
+    function enviarMensagem() {
+      const texto = campo.value.trim();
+
+      if (texto === "") {
+        final.style.display = "block";
+        final.innerHTML = "Ela permanece em silêncio, esperando algo que nunca vem...";
+      } else {
+        const respostas = [
+          "Ela leu em silêncio, como quem se reconhece em cada palavra.",
+          "A mensagem ficou entre vocês, suspensa no ar.",
+          "Ela não respondeu, mas algo nela se moveu.",
+          "Suas palavras ecoaram no vazio — e o vazio respondeu.",
+          "Talvez ela tenha entendido. Ou talvez apenas sentiu."
+        ];
+        const respostaAleatoria = respostas[Math.floor(Math.random() * respostas.length)];
+        
+        final.style.display = "block";
+        final.innerHTML = `<p>“${texto}”</p><p>${respostaAleatoria}</p>`;
+      }
+
+      campo.value = "";
+    }
+  </script>
+      <br>
+      <br>
+      <br>
+        <img src="LOGO_BRANCO.PNG" style="width: 15%; height: auto;"> 
+        <br>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Projeto de Faculdade</p>
+    </footer>
+</body>
+</html>
+<script>
+  
+</script>
